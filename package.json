@@ -7,9 +7,13 @@
     "server": "cd server && npm run dev",
     "client": "cd client && npm run dev",
     "build": "cd client && npm install && npm run build",
-    "start": "cd server && node index.js",
-    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
-    "render:build": "cd server && npm install && cd ../client && npm install && npm run build"
+    "start": "node server/index.js",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
   },
   "devDependencies": {
     "concurrently": "^9.0.1"
