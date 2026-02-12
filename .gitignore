@@ -1,0 +1,9 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+client/dist/
+server/roadmap.db
+server/roadmap.db-wal
+server/roadmap.db-shm
+release/
+.DS_Store
